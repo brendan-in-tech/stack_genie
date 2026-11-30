@@ -1,110 +1,61 @@
 # Stack Genie
 
-A modern React TypeScript application built with Vite and TailwindCSS, designed to help developers choose the right tech stack for their projects.
+**Choose what you're building and what it needs. Get a suggested tech stack in a few clicks.**
 
-## 🚀 Features
+For the first hour of a project, when you want a sensible starting list instead of another comparison article.
 
-- ⚡️ Lightning fast development with Vite
-- 🎯 Type-safe development with TypeScript
-- 🎨 Utility-first styling with TailwindCSS
-- 📱 Responsive design
-- 🧩 Component-based architecture
-- 🔍 ESLint for code quality
-- 🎭 Modern React patterns and best practices
-
-## 📦 Prerequisites
-
-- Node.js (v18 or higher)
-- npm or yarn or pnpm
-
-## 🛠️ Setup
-
-1. Clone the repository:
 ```bash
-git clone <repository-url>
-cd stack-genie
-```
-
-2. Install dependencies:
-```bash
-npm install
-# or
-yarn install
-# or
-pnpm install
-```
-
-3. Start the development server:
-```bash
+git clone https://github.com/brendan-in-tech/stack_genie.git
+cd stack_genie
+npm ci
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-The application will be available at `http://localhost:5173`
+Open <http://localhost:5173>. You need Node 18 or newer.
 
-## 🏗️ Build
+## How to use it
 
-To build the application for production:
+1. Pick a type: mobile, web, backend or full-stack.
+2. Pick one or more platforms, such as iOS, React or Django.
+3. Tick what it needs: login, real-time chat, payments, AI or a database.
+4. Read the suggestion, or download it as `stack-recommendations.json`.
 
-```bash
-npm run build
-# or
-yarn build
-# or
-pnpm build
-```
+### Example
 
-## 📝 Available Scripts
+A web app on React with login and payments gets:
 
-- `dev` - Start the development server
-- `build` - Build for production
-- `preview` - Preview the production build locally
-- `lint` - Run ESLint for code quality checking
+| Part | Suggestion |
+|---|---|
+| Frontend | React.js, Next.js |
+| Database | PostgreSQL |
+| Tools | Supabase Auth, JWT, Stripe, PayPal SDK |
 
-## 🔧 Technology Stack
+## Good to know
 
-- [React](https://reactjs.org/) - UI Library
-- [TypeScript](https://www.typescriptlang.org/) - Programming Language
-- [Vite](https://vitejs.dev/) - Build Tool
-- [TailwindCSS](https://tailwindcss.com/) - CSS Framework
-- [ESLint](https://eslint.org/) - Code Linting
-- [Lucide React](https://lucide.dev/) - Icon Library
+- **It follows rules, not AI.** Every suggestion comes from [`src/data/recommendations.ts`](src/data/recommendations.ts). Change that file to change the advice.
+- **Some choices add nothing yet.** Next.js as a web platform and Firebase as a backend have no rule.
+- **It runs entirely in the browser.** There is no account, server or tracking in the code.
 
-## 📁 Project Structure
+## Project layout
 
-```
-stack-genie/
-├── src/              # Source code
-├── public/           # Static assets
-├── index.html        # Entry HTML file
-├── vite.config.ts    # Vite configuration
-├── tsconfig.json     # TypeScript configuration
-├── tailwind.config.js # Tailwind configuration
-└── package.json      # Project dependencies and scripts
-```
+| Path | What is in it |
+|---|---|
+| `src/App.tsx` | The choices and the page |
+| `src/data/recommendations.ts` | The rules |
+| `src/components/RecommendationCard.tsx` | How a suggestion is shown |
+| `src/types.ts` | Types |
 
-## 🤝 Contributing
+Built with React 18, TypeScript, Vite and Tailwind CSS.
 
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add some amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+## Commands
 
-## 📄 License
+| Command | Does |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run build` | Build to `dist/` |
+| `npm run preview` | Serve the build |
+| `npm run lint` | Run ESLint (reports 6 unused names today) |
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+## License
 
-## 👥 Authors
-
-- Brendan In Tech - Initial work
-
-## 🙏 Acknowledgments
-
-- React Team
-- Vite Team
-- TailwindCSS Team
-- All contributors who help improve this project
+No `LICENSE` file yet. The previous README said MIT.
