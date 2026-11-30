@@ -4,6 +4,8 @@
 
 For the first hour of a project, when you want a sensible starting list instead of another comparison article.
 
+<p align="center"><img src="docs/screenshot.png" width="560" alt="Stack Genie: web app, React, login and payments chosen, with the recommended stack below"></p>
+
 ```bash
 git clone https://github.com/brendan-in-tech/stack_genie.git
 cd stack_genie
