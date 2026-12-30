@@ -6,6 +6,10 @@ For the first hour of a project, when you want a sensible starting list instead 
 
 <p align="center"><img src="docs/screenshot.png" width="560" alt="Stack Genie: web app, React, login and payments chosen, with the recommended stack below"></p>
 
+## Quick start
+
+You need Node 18 or newer.
+
 ```bash
 git clone https://github.com/brendan-in-tech/stack_genie.git
 cd stack_genie
@@ -13,7 +17,7 @@ npm ci
 npm run dev
 ```
 
-Open <http://localhost:5173>. You need Node 18 or newer.
+Open <http://localhost:5173>.
 
 ## How to use it
 
@@ -32,7 +36,7 @@ A web app on React with login and payments gets:
 | Database | PostgreSQL |
 | Tools | Supabase Auth, JWT, Stripe, PayPal SDK |
 
-## Good to know
+## Known limits
 
 - **It follows rules, not AI.** Every suggestion comes from [`src/data/recommendations.ts`](src/data/recommendations.ts). Change that file to change the advice.
 - **Some choices add nothing yet.** Next.js as a web platform and Firebase as a backend have no rule.
